@@ -11,7 +11,7 @@ Voice-first visit closeout for frontline health workers: speak the visit, get a 
 
 Result: five JTBD interviews, ten insights, a PRD for eight features and a working prototype, used by 18 ASHA workers. There are no outcome numbers yet.
 
-[Live demo](https://setu-working-voice-to-report-demo.vercel.app) | [Code](https://github.com/krishaadave/setu-visit-closeout) | [Strategy](https://github.com/krishaadave/setu-product-strategy)
+[Live demo](https://krishaadave.github.io/setu-visit-closeout/) | [Code](https://github.com/krishaadave/setu-visit-closeout) | [Strategy](https://github.com/krishaadave/setu-product-strategy)
 
 ### AI support copilot
 Retrieval-augmented copilot that drafts a support answer from policy and holds it until an agent approves every field.
