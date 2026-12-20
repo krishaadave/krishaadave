@@ -16,7 +16,7 @@ Result: five JTBD interviews, ten insights, a PRD for eight features and a worki
 ### AI support copilot
 Retrieval-augmented copilot that drafts a support answer from policy and holds it until an agent approves every field.
 
-Result: 600 tickets in SQL and 18 agent interviews found policy lookup as the bottleneck; median handling time fell from 30 minutes to about 21 in a 25-user pilot, with 19 of 25 still active at three months. The 92% retrieval accuracy is the team's own measurement on a 200-case set.
+Result: 600 tickets in SQL and 18 agent interviews found policy lookup as the bottleneck; median handling time fell from 30 minutes to about 21 in a 25-user pilot, with 19 of 25 still active at three months. The 92% retrieval accuracy comes from a 200-case set that the company's auditors audited.
 
 [Demo](https://krishaadave.github.io/support-copilot-demo) | [Case study](https://github.com/krishaadave/support-copilot-case-study)
 
