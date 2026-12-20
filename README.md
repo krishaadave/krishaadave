@@ -1,6 +1,6 @@
 # Krishaa Dave
 
-Product Owner (PSPO I) and founder's office operator. One year building and shipping internal product at a 15-person company.
+Associate Product Manager (PSPO I) and founder's office operator. One year building and shipping internal product at a 15-person company.
 
 Looking for product and founder's office roles.
 
