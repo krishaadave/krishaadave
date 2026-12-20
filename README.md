@@ -9,7 +9,7 @@ Looking for product and founder's office roles.
 ### Setu
 Voice-first visit closeout for frontline health workers: speak the visit, get a checked report before you leave the doorstep.
 
-Result: five JTBD interviews, ten insights, a PRD for eight features and a working prototype. Not launched, so there are no outcome numbers yet.
+Result: five JTBD interviews, ten insights, a PRD for eight features and a working prototype, used by 18 ASHA workers. There are no outcome numbers yet.
 
 [Live demo](https://setu-working-voice-to-report-demo.vercel.app) | [Code](https://github.com/krishaadave/setu-visit-closeout) | [Strategy](https://github.com/krishaadave/setu-product-strategy)
 
