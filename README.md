@@ -28,7 +28,7 @@ Result (period not named in the record): I read the funnel by cohort, designed t
 [Case study](https://github.com/krishaadave/onboarding-funnel-case-study)
 
 ### Online retail retention analysis
-Cohort retention, churn and revenue at risk on the public UCI Online Retail II dataset, in SQL and Python, followed by a holdout test and a weekly KPI view.
+Cohort retention, churn and revenue at risk on the public UCI Online Retail II dataset, in SQL and Python, followed by a simulated holdout campaign and a weekly KPI view.
 
 Result (24 months of data to November 2011): I ran the cohort analysis in SQL and Python, then the holdout and the weekly KPI view; 70.0% of a cohort buys again within 12 months while 18.4% is active in month 12, and GBP 972,659 of trailing revenue sat with customers quiet for 91+ days. The holdout campaign is a simulation on real data, so its effect size is an assumption.
 
